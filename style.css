@@ -1,0 +1,198 @@
+:root {
+  /* NOVA PALETA */
+  --primary: #112250;     /* azul escuro (principal) */
+  --secondary: #3C507D;   /* azul médio */
+  --accent: #E0C58F;      /* dourado suave */
+
+  --dark: #112250;
+  --text: #2e2e2e;
+
+  --bg: #F5F0E9;          /* fundo claro elegante */
+  --white: #ffffff;
+
+  --border-light: #D9CBC2; /* bege suave */
+}
+
+/* BASE */
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.resume-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 40px;
+  border-top: 4px solid var(--primary);
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(17,34,80,0.08);
+}
+
+/* HEADER */
+
+.top-header{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.header-left{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.photo-wrap{
+  width: 170px;
+  height: 210px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-light);
+}
+
+.profile-photo{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* TITULOS */
+
+h1{
+  margin: 0;
+  color: var(--dark);
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.professional-title{
+  color: var(--secondary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 6px 0;
+}
+
+.contact-info p{
+  margin: 4px 0;
+  font-size: 0.85rem;
+}
+
+.contact-info a{
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* QR */
+
+.qr-code img{
+  width: 110px;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+}
+
+.qr-caption{
+  font-size: 0.7rem;
+  color: #777;
+}
+
+/* SECTIONS */
+
+h2{
+  margin-top: 32px;
+  color: var(--primary);
+  border-bottom: 1px solid var(--secondary);
+  padding-bottom: 4px;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* EXPERIÊNCIA */
+
+.experience-item{
+  margin-bottom: 18px;
+}
+
+.experience-header{
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.institution{
+  display: block;
+  color: var(--secondary);
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+/* SKILLS */
+
+.skills-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.skill-card{
+  background: #fbfaf7;
+  padding: 14px;
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 768px){
+
+  .resume-container{
+    padding: 25px;
+  }
+
+  .top-header{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .header-left{
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* IMPRESSÃO */
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .resume-container {
+    box-shadow: none;
+    border-radius: 0;
+    border-top: 4px solid var(--primary);
+  }
+
+  a {
+    text-decoration: none;
+    color: var(--text);
+  }
+}
